@@ -1,0 +1,8 @@
+{
+  "name": "CipherStage",
+  "description": "A cinematic password extraction simulator and creator prop studio for recording coding and decryption sequences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
